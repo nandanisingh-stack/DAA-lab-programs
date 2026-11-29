@@ -50,34 +50,16 @@ Lakshmangarh, Rajasthan
   <tr>
     <td>1</td>
     <td>A</td>
-    <td><a href="#program-1-addition-of-two-numbers">Program 1</a></td>
+    <td><a href="#program-1-Math function graph">Program 1</a></td>
   </tr>
 
   <tr>
     <td>2</td>
     <td>Largest of Three Numbers</td>
-    <td><a href="#program-2-largest-of-three-numbers">Program 2</a></td>
+    <td><a href="#program-2-Math Module Functions">Program 2</a></td>
   </tr>
 
-  <tr>
-    <td>3</td>
-    <td>Factorial of a Number</td>
-    <td><a href="#program-3-factorial-of-a-number">Program 3</a></td>
-  </tr>
-
-  <tr>
-    <td>4</td>
-    <td>Prime Number Check</td>
-    <td><a href="#program-4-prime-number-check">Program 4</a></td>
-  </tr>
-
-  <tr>
-    <td>5</td>
-    <td>Fibonacci Series</td>
-    <td><a href="#program-5-fibonacci-series">Program 5</a></td>
-  </tr>
-</table>
-
+  
 
 ---
 
