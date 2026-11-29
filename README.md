@@ -11,14 +11,14 @@
 
 <br>
 
-# PYTHON PROGRAMMING LAB
+# DAA PROGRAMMING LAB
 
 ### LAB RECORD
 
 <br><br>
 
-**Student Name:** Priyanka Meena
-**Enrollment Number:** 250001
+**Student Name:** Nandani Singh
+**Enrollment Number:** 240150
 
 <br>
 
@@ -49,7 +49,7 @@ Lakshmangarh, Rajasthan
 
   <tr>
     <td>1</td>
-    <td>Addition of Two Numbers</td>
+    <td>A</td>
     <td><a href="#program-1-addition-of-two-numbers">Program 1</a></td>
   </tr>
 
@@ -83,29 +83,46 @@ Lakshmangarh, Rajasthan
 
 <div style="page-break-after: always;"></div>
 
-# Program 1: Addition of Two Numbers
+# Program 1:Math function graph
 
 ## Aim
 
-To write a Python program to find the sum of two numbers.
+To implement functions of math modules in graph
 
 ## Program
 
-```python
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
+```import matplotlib.pyplot as plt
+import math
 
-sum = a + b
+x = [1, 2, 3, 4, 5]
+y = [10, 15, 13, 17, 20]
 
-print("Sum =", sum)
+y1 = [math.log10(i) for i in x]
+y2 = [i for i in x]
+y3 = [i * math.log10(i) for i in x]
+y4 = [i * i for i in x]
+
+plt.plot(x, y, marker='o', label='y')
+plt.plot(x, y1, marker='o', label='log10(x)')
+plt.plot(x, y2, marker='o', label='x')
+plt.plot(x, y3, marker='o', label='x log10(x)')
+plt.plot(x, y4, marker='o', label='x²')
+
+plt.title("Line Graph")
+plt.xlabel("X-axis")
+plt.ylabel("Y-axis")
+plt.legend()
+plt.grid(True)
+
+plt.show()
+
 ```
 
-## Sample Output
+##  Output
 
-```text
-Enter first number: 10
-Enter second number: 20
-Sum = 30
+```<img width="665" height="465" alt="image" src="https://github.com/user-attachments/assets/8fbcea33-f019-40cd-a867-3581be51b3d6" />
+
+
 ```
 
 [Back to Index](#index)
@@ -114,149 +131,54 @@ Sum = 30
 
 <div style="page-break-after: always;"></div>
 
-# Program 2: Largest of Three Numbers
+# Program 2: Math Module Functions
 
 ## Aim
 
-To write a Python program to find the largest among three numbers.
+To implement math module functions.
 
 ## Program
 
 ```python
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
-c = int(input("Enter third number: "))
+import math
 
-if a >= b and a >= c:
-    largest = a
-elif b >= a and b >= c:
-    largest = b
-else:
-    largest = c
+# Square root
+print("Square root of 25 is:", math.sqrt(25))
 
-print("Largest number =", largest)
-```
+# Power
+print("2 Power 4:", math.pow(2, 4))
 
-## Sample Output
+# Ceiling value
+print("Ceiling value of 4.2 =", math.ceil(4.2))
 
-```text
-Enter first number: 10
-Enter second number: 25
-Enter third number: 15
-Largest number = 25
-```
+# Floor value
+print("Floor value of 4.2 =", math.floor(4.2))
 
-[Back to Index](#index)
-
----
-
-<div style="page-break-after: always;"></div>
-
-# Program 3: Factorial of a Number
-
-## Aim
-
-To write a Python program to calculate the factorial of a given number.
-
-## Program
-
-```python
 n = int(input("Enter a number: "))
 
-fact = 1
+# Factorial
+print("Factorial n:", math.factorial(n))
 
-for i in range(1, n + 1):
-    fact = fact * i
+# Log and log 10
+print("Log n:", math.log(n))
+print("Log10 (n)", math.log10(n))
 
-print("Factorial =", fact)
+# Sin, cos and tan
+print("Sin n:", math.sin(n))
+print("Cos n:", math.cos(n))
+print("Tan n:", math.tan(n))
+
+# Radians and degrees
+print("n in radians:", math.radians(n))
+print("n in degrees:", math.degrees(n))
+
+# Greatest common divisor
+print("Greatest common divisor of n and 57:", math.gcd(n, 57))
+
+# Absolute value
+print("Absolute value of n:", math.fabs(n))
+
 ```
 
-## Sample Output
 
-```text
-Enter a number: 5
-Factorial = 120
-```
 
-[Back to Index](#index)
-
----
-
-<div style="page-break-after: always;"></div>
-
-# Program 4: Prime Number Check
-
-## Aim
-
-To write a Python program to check whether a given number is prime or not.
-
-## Program
-
-```python
-n = int(input("Enter a number: "))
-
-prime = True
-
-if n < 2:
-    prime = False
-else:
-    for i in range(2, n):
-        if n % i == 0:
-            prime = False
-            break
-
-if prime:
-    print(n, "is a Prime Number")
-else:
-    print(n, "is not a Prime Number")
-```
-
-## Sample Output
-
-```text
-Enter a number: 7
-7 is a Prime Number
-```
-
-[Back to Index](#index)
-
----
-
-<div style="page-break-after: always;"></div>
-
-# Program 5: Fibonacci Series
-
-## Aim
-
-To write a Python program to generate the Fibonacci series.
-
-## Program
-
-```python
-n = int(input("Enter number of terms: "))
-
-a = 0
-b = 1
-
-for i in range(n):
-    print(a, end=" ")
-    a, b = b, a + b
-```
-
-## Sample Output
-
-```text
-Enter number of terms: 7
-0 1 1 2 3 5 8
-```
-
-[Back to Index](#index)
-
----
-
-Example:
-
-```python
-class Student:
-    def display(self):
-        print("Hello")
