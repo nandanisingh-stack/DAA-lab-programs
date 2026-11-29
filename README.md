@@ -501,7 +501,7 @@ print("Value of pi:", math.pi)
 
 ##  Output
 
-<img width="592" height="793" alt="image" src="https://github.com/user-attachments/assets/411777a0-36e8-4c99-8dd4-9a13daafed99" />
+
 
 
 [Back to Index](#index)
@@ -731,7 +731,7 @@ End
 
 ## Flowchart
 
-<img width="1369" height="2683" alt="Main" src="https://github.com/user-attachments/assets/f899002b-11d7-49b7-94a4-22d0088fea2d" />
+<img width="617" height="788" alt="image" src="https://github.com/user-attachments/assets/1499b220-cd05-441d-b2e9-ab7e007c74ab" />
 
 ## Code
 
