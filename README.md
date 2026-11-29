@@ -49,13 +49,13 @@ Lakshmangarh, Rajasthan
 
   <tr>
     <td>1</td>
-    <td>A</td>
+    <td>Math function graph</td>
     <td><a href="#program-1-Math function graph">Program 1</a></td>
   </tr>
 
   <tr>
     <td>2</td>
-    <td>Largest of Three Numbers</td>
+    <td>Math Module Functions</td>
     <td><a href="#program-2-Math Module Functions">Program 2</a></td>
   </tr>
 
