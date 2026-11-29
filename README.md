@@ -866,7 +866,8 @@ End
 
 ## Flowchart
 
-<img width="1427" height="2278" alt="Main" src="https://github.com/user-attachments/assets/247f2740-7e4a-48f5-a4df-a77756b945fd" />
+<img width="672" height="527" alt="image" src="https://github.com/user-attachments/assets/747e3789-b1fc-415a-9de1-ce94172b6227" />
+
 
 ## Code
 
