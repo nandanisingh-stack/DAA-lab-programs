@@ -921,7 +921,7 @@ End
 
 ## Flowchart
 
-<img width="568" height="964" alt="image" src="https://github.com/user-attachments/assets/b7c4b218-4d0d-4da1-a58a-c2a632b35082" />
+<img width="531" height="762" alt="image" src="https://github.com/user-attachments/assets/e091286e-5488-46ae-9d57-8964434ab2ee" />
 
 ## Code
 
@@ -937,7 +937,7 @@ print("Smallest element:", smallest)
 
 ##  Output
 
-<img width="355" height="121" alt="image" src="https://github.com/user-attachments/assets/8deaa4bf-e0ce-4da1-8461-d5f0f1a70798" />
+<img width="517" height="216" alt="image" src="https://github.com/user-attachments/assets/f602fdcc-8eb0-4383-b7cb-5199378502ea" />
 
 
 [Back to Index](#index)
